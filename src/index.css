@@ -1,0 +1,88 @@
+/* iOS Apple Notes Dark Mode Clone Base */
+
+:root {
+  /* Apple iOS Colors */
+  --ios-bg: #000000;
+  --ios-surface: #1C1C1E;
+  /* Elevated areas, cards, modais */
+  --ios-separator: #38383A;
+  --ios-tint: #E5A00D;
+  /* Apple Notes Yellow/Orange */
+
+  --ios-text-primary: #FFFFFF;
+  --ios-text-secondary: #8E8E93;
+  --ios-text-tertiary: #48484A;
+
+  --ios-red: #FF453A;
+
+  --font-ios: -apple-system, blinkmacsystemfont, "SF Pro Display", "SF Pro Text", roboto, helvetica, arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-ios);
+  background-color: var(--ios-bg);
+  color: var(--ios-text-primary);
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+#root {
+  height: 100%;
+}
+
+/* Base App Layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  background-color: var(--ios-bg);
+}
+
+/* Utilities */
+button,
+input,
+textarea {
+  font-family: inherit;
+  background: none;
+  border: none;
+  outline: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.ios-glass {
+  background: rgba(28, 28, 30, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Scrollbar styling (hide for pure mobile feel, thin for desktop) */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ios-separator);
+  border-radius: 4px;
+}
